@@ -1,5 +1,4 @@
 import pygame
-
 import random
 
 SCREEN_WIDTH, SCREEN_HEIGHT = 640, 480
